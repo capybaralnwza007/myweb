@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>เป็นแฟนกันไหม 💕</title>
+<style>
+  body {
+    background-color: #ffe6f2;
+    font-family: "Comic Sans MS", cursive;
+    text-align: center;
+    margin-top: 80px;
+    color: #ff5fa2;
+    overflow: hidden;
+  }
+  h1 {
+    font-size: 2.2em;
+  }
+  .btn {
+    font-size: 1.2em;
+    padding: 10px 20px;
+    margin: 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  #yes {
+    background-color: #ff9ecb;
+    color: white;
+  }
+  #no {
+    background-color: #ffd1dc;
+    color: #ff5fa2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  img {
+    width: 220px;
+    margin-top: 20px;
+    border-radius: 20px;
+  }
+</style>
+</head>
+<body>
+  <h1>เป็นแฟนกันไหม 💞</h1>
+  <button id="yes" class="btn">เป็น 💗</button>
+  <button id="no" class="btn">ไม่เป็น 💔</button>
+
+  <div id="result"></div>
+
+  <script>
+    const yes = document.getElementById("yes");
+    const no = document.getElementById("no");
+
+    // เมื่อกด "เป็น"
+    yes.addEventListener("click", () => {
+      document.body.innerHTML = `
+        <h1>รักน้าา 💖</h1>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7ZBe3vNqm9e2FnIgAmMDjCc9S7YYFKWBd0g&usqp=CAU" alt="love image">
+      `;
+    });
+
+    // เมื่อกด "ไม่เป็น" ให้ปุ่มหนีไปตำแหน่งสุ่มใหม่
+    no.addEventListener("click", () => {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      no.style.left = x + "px";
+      no.style.top = y + "px";
+    });
+  </script>
+</body>
+</html>
